@@ -20094,7 +20094,7 @@ var useSelector = /* @__PURE__ */ createSelectorHook();
 var batch = defaultNoopBatch;
 const scriptRel = "modulepreload";
 const assetsURL = function(dep) {
-  return "/" + dep;
+  return "/kombai-tun-hub/" + dep;
 };
 const seen = {};
 const __vitePreload = function preload(baseModule, deps, importerUrl) {
@@ -36895,4 +36895,4 @@ function ErrorBoundaryReporter(_ref) {
 clientExports.createRoot(document.getElementById("root")).render(
   /* @__PURE__ */ jsxRuntimeExports.jsx(reactExports.StrictMode, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(ErrorBoundaryReporter, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(KombaiWrapper, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(App, {}) }) }) })
 );
-//# sourceMappingURL=index-D2NCwZi-.js.map
+//# sourceMappingURL=index-Cq5B_rdY.js.map
